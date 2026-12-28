@@ -1,6 +1,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Fazorika/.github/main/profile/assets/banner.png" alt="Fazorika — Engineering without barriers" width="100%"></p>
 
-[English](#english) · [Русский](#русский)
+[English](#user-content-english) · [Русский](#user-content-русский)
 
 ## English
 Fazorika is an independent engineering software initiative focused on electrical circuit simulation, analysis and calculations. Our goal is to make reliable engineering tools accessible through open-source development.
