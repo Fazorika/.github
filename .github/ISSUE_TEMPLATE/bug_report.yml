@@ -1,0 +1,30 @@
+name: Bug report / Ошибка
+description: Report a reproducible defect / Сообщить об ошибке
+body:
+- type: markdown
+  attributes:
+    value: Do not include secrets or vulnerabilities. / Не публикуйте секреты и уязвимости.
+- type: textarea
+  id: version
+  attributes:
+    label: Version and OS / Версия и ОС
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce / Шаги воспроизведения
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior / Ожидаемое поведение
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behavior / Фактическое поведение
+  validations:
+    required: true

@@ -1,0 +1,24 @@
+name: Feature request / Предложение
+description: Suggest an improvement / Предложить улучшение
+body:
+- type: markdown
+  attributes:
+    value: Do not include secrets or vulnerabilities. / Не публикуйте секреты и уязвимости.
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem / Проблема
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed solution / Предлагаемое решение
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives / Альтернативы
+  validations:
+    required: false
