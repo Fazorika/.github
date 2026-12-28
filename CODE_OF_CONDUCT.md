@@ -1,0 +1,6 @@
+# Code of conduct / Кодекс поведения
+## English
+Treat others respectfully. Constructive technical disagreement is welcome. Harassment, threats, discrimination, personal attacks, publishing private information without consent and spam are unacceptable. Maintainers may remove content, warn or restrict participation proportionately. Report misconduct privately to an organization owner through an available private contact channel; do not post sensitive details publicly. If no private channel is listed, request one without describing the incident. Reports should be handled discreetly; conflicts of interest should be referred to another owner when possible.
+
+## Русский
+Уважайте участников. Конструктивные технические разногласия приветствуются. Запрещены травля, угрозы, дискриминация, личные оскорбления, публикация личных данных без согласия и спам. Владельцы могут удалять материалы, предупреждать и ограничивать участие соразмерно нарушению. Сообщайте о нарушениях владельцу организации через доступный приватный канал; не раскрывайте чувствительные детали публично. Если канал не указан, запросите его без описания инцидента. Обращения рассматриваются конфиденциально, насколько возможно; при конфликте интересов обращение передаётся другому владельцу при его наличии.
