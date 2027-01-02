@@ -7,7 +7,7 @@ Fazorika is an independent engineering software initiative focused on electrical
 
 | Project | Purpose | Status |
 | --- | --- | --- |
-| [FazorikaStudio](https://github.com/Fazorika/FazorikaStudio) | Electrical circuit design and simulation | Released · [v0.1.0](https://github.com/Fazorika/FazorikaStudio/releases/tag/v0.1.0) |
+| [FazorikaStudio](https://github.com/Fazorika/FazorikaStudio) | Electrical circuit design and simulation | Released · [Windows builds v0.1.0](https://github.com/Fazorika/FazorikaStudio/releases/tag/v0.1.0) · [Source code v0.1.1](https://github.com/Fazorika/FazorikaStudio/releases/tag/v0.1.1) |
 | FazorikaCalc | Electrical and engineering calculations | Redevelopment planned |
 | FazorikaSuite | Integrated engineering toolkit | Planned |
 
@@ -20,7 +20,7 @@ Fazorika — независимая инициатива по созданию �
 
 | Проект | Назначение | Статус |
 | --- | --- | --- |
-| [FazorikaStudio](https://github.com/Fazorika/FazorikaStudio) | Проектирование и моделирование цепей | Выпущен · [v0.1.0](https://github.com/Fazorika/FazorikaStudio/releases/tag/v0.1.0) |
+| [FazorikaStudio](https://github.com/Fazorika/FazorikaStudio) | Проектирование и моделирование цепей | Выпущен · [Сборки Windows v0.1.0](https://github.com/Fazorika/FazorikaStudio/releases/tag/v0.1.0) · [Исходники v0.1.1](https://github.com/Fazorika/FazorikaStudio/releases/tag/v0.1.1) |
 | FazorikaCalc | Электротехнические и инженерные расчёты | Планируется переработка |
 | FazorikaSuite | Единый комплект инженерных инструментов | Планируется |
 
