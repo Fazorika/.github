@@ -11,4 +11,4 @@
 - [ ] Scope is focused / Изменения целевые
 - [ ] Tests and documentation updated where needed / Тесты и документация обновлены при необходимости
 - [ ] No secrets or unauthorized material / Нет секретов или неправомерно используемых материалов
-- [ ] Risks and relevant AI assistance disclosed / Риски и существенное использование ИИ указаны
+- [ ] Relevant risks disclosed / Существенные риски указаны
